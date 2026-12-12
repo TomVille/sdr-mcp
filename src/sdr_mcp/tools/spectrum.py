@@ -19,7 +19,7 @@ from ..handlers import (
 async def sdr_spectrum(
     operation: str,
     host: str = "localhost",
-    port: int = 8765,
+    port: int = 11120,
 ) -> dict[str, Any]:
     """Portmanteau SDR spectrum and streaming operations.
 
@@ -31,7 +31,7 @@ async def sdr_spectrum(
     ## Examples
     `sdr_spectrum(operation="spectrum")` -> `{"success": True, "spectrum": [...]}`
     `sdr_spectrum(operation="waterfall")` -> waterfall history lines
-    `sdr_spectrum(operation="start_websocket")` -> start ws://localhost:8765 stream
+    `sdr_spectrum(operation="start_websocket")` -> start ws://localhost:11120 stream
     """
     if operation == "spectrum":
         return await get_spectrum()

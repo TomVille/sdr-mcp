@@ -140,7 +140,7 @@ npm run dev
 ```
 
 Opens at `http://localhost:11118`. The dashboard connects to:
-- WebSocket on `ws://localhost:8765` for real-time spectrum data
+- WebSocket on `ws://localhost:11120` for real-time spectrum data
 - MCP HTTP on `http://localhost:11119/mcp` for tool calls
 
 ---

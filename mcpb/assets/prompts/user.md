@@ -636,7 +636,7 @@ sdr_stations(operation="search", query="ORF")
 
 ### WebSocket server won't start
 
-1. Port 8765 may be in use. Stop other applications using that port.
+1. Port 11120 may be in use. Stop other applications using that port.
 2. Check status: `sdr_spectrum(operation="websocket_status")`.
 3. If already running, connect to it rather than starting a new one.
 

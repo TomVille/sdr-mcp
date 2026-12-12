@@ -141,7 +141,7 @@ async def get_waterfall() -> dict[str, Any]:
         return {"success": False, "error": str(e)}
 
 
-async def start_websocket_server(host: str = "localhost", port: int = 8765) -> dict[str, Any]:
+async def start_websocket_server(host: str = "localhost", port: int = 11120) -> dict[str, Any]:
     """Start the WebSocket server for real-time spectrum streaming."""
     try:
         from ..websocket_server import SDRWebSocketServer

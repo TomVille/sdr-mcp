@@ -60,7 +60,7 @@ function createPcmPlayer(sampleRate: number) {
   };
 }
 
-export function useSDRWebSocket(url: string = "ws://localhost:8765") {
+export function useSDRWebSocket(url: string = "ws://localhost:11120") {
   const wsRef = useRef<WebSocket | null>(null);
   const [connectionState, setConnectionState] =
     useState<ConnectionState>("disconnected");

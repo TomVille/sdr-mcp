@@ -23,7 +23,7 @@ The server runs as a FastMCP 3.4+ instance exposing seven portmanteau tools. It 
 Claude Desktop / Cursor  <--MCP/STDIO-->  sdr-mcp (FastMCP 3.4)
                                               ├── pyrtlsdr (RTL-SDR hardware)
                                               ├── numpy/scipy (FFT processing)
-                                              ├── WebSocket server (port 8765)
+                                              ├── WebSocket server (port 11120)
                                               ├── GNU Radio sidecar (Docker, port 11223)
                                               ├── rtl_tcp (port 1234)
                                               ├── UDP Audio Relay (port 7355)
@@ -195,7 +195,7 @@ Returns: frequency bins, power spectrum (dB), signal count, peak/average power, 
 Returns: list of spectrum lines for time-varying signal visualization.
 
 **start_websocket** -- Start the WebSocket broadcast server.
-Parameters: `host` (default "localhost"), `port` (default 8765).
+Parameters: `host` (default "localhost"), `port` (default 11120).
 Returns: WebSocket URL, server status.
 
 **stop_websocket** -- Stop the WebSocket broadcast server.
@@ -213,7 +213,7 @@ Returns: native demod flag, WebSocket audio state, sidecar UDP relay state.
 |-----------|------|----------|---------|---------|
 | operation | str | yes | -- | all |
 | host | str | no | "localhost" | start_websocket |
-| port | int | no | 8765 | start_websocket |
+| port | int | no | 11120 | start_websocket |
 
 #### Return Format
 
@@ -229,12 +229,12 @@ Returns: native demod flag, WebSocket audio state, sidecar UDP relay state.
  "message": "Waterfall data with 100 lines retrieved"}
 
 # WebSocket started
-{"success": True, "websocket_url": "ws://localhost:8765",
- "message": "WebSocket server started on ws://localhost:8765"}
+{"success": True, "websocket_url": "ws://localhost:11120",
+ "message": "WebSocket server started on ws://localhost:11120"}
 
 # WebSocket status
 {"success": True, "websocket_running": True,
- "websocket_url": "ws://localhost:8765", "connected_clients": 2,
+ "websocket_url": "ws://localhost:11120", "connected_clients": 2,
  "audio_relay_running": True}
 ```
 
@@ -582,7 +582,7 @@ await sdr_sampling_hint(topic="longwave radio in Central Europe")
 | 11118 | React frontend dashboard |
 | 11119 | MCP HTTP streamable transport |
 | 10892 | REST Web API (chat/status bridge) |
-| 8765 | WebSocket spectrum streaming |
+| 11120 | WebSocket spectrum streaming |
 | 7355 | UDP audio relay (PCM from GNU Radio) |
 | 11223 | GNU Radio sidecar HTTP API |
 | 1234 | rtl_tcp (IQ samples for GNU Radio) |

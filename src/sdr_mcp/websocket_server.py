@@ -26,7 +26,7 @@ AUDIO_SAMPLE_RATE = 48_000
 class SDRWebSocketServer:
     """WebSocket server for real-time SDR spectrum and audio streaming."""
 
-    def __init__(self, host: str = "localhost", port: int = 8765):
+    def __init__(self, host: str = "localhost", port: int = 11120):
         self.host = host
         self.port = port
         self.connected_clients: set[websockets.WebSocketServerProtocol] = set()
@@ -149,7 +149,7 @@ class SDRWebSocketServer:
 
         self.connected_clients -= disconnected_clients
 
-    async def handle_client(self, websocket: websockets.WebSocketServerProtocol, path: str):
+    async def handle_client(self, websocket: websockets.WebSocketServerProtocol, path: str = ""):
         logger.info("New SDR client connected: %s", websocket.remote_address)
         self.connected_clients.add(websocket)
 

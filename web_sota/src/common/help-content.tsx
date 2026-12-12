@@ -212,7 +212,7 @@ export const HELP_TABS: HelpTab[] = [
           Ports: Web UI <span className="font-mono">11118</span>, MCP HTTP{" "}
           <span className="font-mono">11119</span>, Web API{" "}
           <span className="font-mono">10892</span>, WebSocket{" "}
-          <span className="font-mono">8765</span>.
+          <span className="font-mono">11120</span>.
         </p>
       </div>
     ),

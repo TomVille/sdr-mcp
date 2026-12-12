@@ -47,7 +47,7 @@ Tool fn calls SDRCapture/Processor/DB → returns dict → JSON-RPC response
 
 ### WebSocket Streaming Flow (Real-time)
 ```
-Browser → ws://localhost:8765 → SDRWebSocketServer
+Browser → ws://localhost:11120 → SDRWebSocketServer
                                       ↓
                            Starts capture loop (100ms intervals)
                                       ↓
@@ -66,7 +66,7 @@ Browser → Vite dev server (11118) → React SPA
     (WebSocket) (WebSocket) (static)  (CORS API)  (CORS API)
          |          |          |          |          |
          v          v          v          v          v
-    ws://8765   ws://8765  MCP tools  radio-    sigidwiki.
+    ws://11120   ws://11120  MCP tools  radio-    sigidwiki.
                                     browser.info  com
 ```
 
@@ -76,7 +76,7 @@ Browser → Vite dev server (11118) → React SPA
 |------|-------|------|
 | STDIO | Claude Desktop, CLI tools | stdin/stdout |
 | HTTP | Web dashboard, REST clients | 11119 |
-| WebSocket | Real-time spectrum streaming | 8765 |
+| WebSocket | Real-time spectrum streaming | 11120 |
 
 The transport module (`transport.py`) supports all three modes. Mode is selected
 via CLI flags (`--http`) or the `MCP_TRANSPORT` environment variable.

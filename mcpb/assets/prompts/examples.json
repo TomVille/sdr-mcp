@@ -53,7 +53,7 @@
   {"tool": "sdr_spectrum", "arguments": {"operation": "waterfall"}},
   {"tool": "sdr_spectrum", "arguments": {"operation": "start_websocket"}},
   {"tool": "sdr_spectrum", "arguments": {"operation": "start_websocket", "host": "0.0.0.0"}},
-  {"tool": "sdr_spectrum", "arguments": {"operation": "start_websocket", "port": 8765}},
+  {"tool": "sdr_spectrum", "arguments": {"operation": "start_websocket", "port": 11120}},
   {"tool": "sdr_spectrum", "arguments": {"operation": "start_websocket", "host": "127.0.0.1", "port": 9000}},
   {"tool": "sdr_spectrum", "arguments": {"operation": "stop_websocket"}},
   {"tool": "sdr_spectrum", "arguments": {"operation": "websocket_status"}},

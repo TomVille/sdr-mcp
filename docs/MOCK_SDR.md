@@ -49,7 +49,7 @@ MockSDRCapture (mock_capture.py)  ← duck-types SDRCapture
          ↓
 SDRProcessor.compute_spectrum / waterfall history
          ↓
-MCP tools + WebSocket :8765 + web UI
+MCP tools + WebSocket :11120 + web UI
 ```
 
 No extra PyPI dependencies — pure NumPy.
